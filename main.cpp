@@ -7,7 +7,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <sys/stat.h>
-
+ 
 // android/log.h bukan bagian dari header bionic
 extern "C" int __android_log_write(int prio, const char* tag, const char* text);
 #define ANDROID_LOG_INFO  4
